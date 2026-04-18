@@ -1,0 +1,4 @@
+# Test-only dependencies. Do NOT add to requirements.txt (Lambda doesn't need these).
+pytest==8.3.5
+respx==0.21.1
+jsonschema==4.23.0   # contract tests: validate mock fixtures against Vanta OpenAPI spec
